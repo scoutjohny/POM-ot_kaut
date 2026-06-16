@@ -6,7 +6,7 @@
     <parameter name="quit" value="YES"/>
     <test name="Test1">
         <classes>
-            <class name="tests."></class>
+            <class name="tests.SauceDemoTest"></class>
         </classes>
     </test>
 </suite>
